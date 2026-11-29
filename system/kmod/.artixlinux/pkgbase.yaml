@@ -17,9 +17,9 @@ repos:
     packages: []
     debug: []
   system:
-    version: 34.3-2
+    version: 34.4-1
     packages:
-      - kmod-34.3-2-x86_64.pkg.tar.zst
+      - kmod-34.4-1-x86_64.pkg.tar.zst
     debug: []
   world-goblins:
     version: null
