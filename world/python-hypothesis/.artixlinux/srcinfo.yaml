@@ -1,9 +1,9 @@
 ---
-version: 6.170.12-1
+version: 6.170.27-1
 pkgbase:
   name: python-hypothesis
   pkgdesc: Advanced Quickcheck style testing library for Python
-  pkgver: 6.170.12
+  pkgver: 6.170.27
   pkgrel: 1
   url: https://hypothesis.readthedocs.org
   arch:
@@ -58,11 +58,11 @@ pkgbase:
     - 'python-rich: for CLI'
     - 'python-watchdog: for tracking file system events'
   source:
-    - python-hypothesis::git+https://github.com/HypothesisWorks/hypothesis#tag=v6.170.12
+    - python-hypothesis::git+https://github.com/HypothesisWorks/hypothesis#tag=v6.170.27
   sha512sums:
-    - b8b337ea814434b73b19caadef8f4954d9932d15e5b209df2fbb6eee9c67c1d2993dd9da7df5b893519d46c273785f55430a5ca445d69afa8d4f9b1c8afdf85c
+    - 364ac1c5c103acd5776e10615e182db871f5492bcb060b929a9b8c15ee192264ef747904bdd72b28c98159cf8a16ba61fa250ff53f0d6a386cc4c2855a189aa0
   b2sums:
-    - 16fa76eec963b8ce8e3c1128042d20b650676988babf4590f73a8198ba612adc07dc32380051c8688052330551c0575c57a7043ac11f49f75b41f8323bf5a6a9
+    - a32a18ba955eb2df58e2e839ae756b6a075352a631599358e4614a032c46ad269112b7f9867588702627e3d5720fe1da039a0283b198de0503a4d210db7927ee
 pkgname:
   - name: python-hypothesis
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
