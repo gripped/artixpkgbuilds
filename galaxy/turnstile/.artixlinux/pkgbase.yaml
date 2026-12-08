@@ -1,15 +1,7 @@
 ---
-pkgbase:
-  name: turnstile
-  version: 0.1.8-7
-  arch:
-    - x86_64
-  pkgname:
-    - turnstile
-    - turnstile-dinit
 actions:
-  addRepo: world
-  removeRepo: galaxy
+  addRepo: galaxy
+  removeRepo: world
   triggersBuild: false
   triggersRebuild: false
   triggersRepoAdd: true
@@ -19,39 +11,51 @@ repos:
   system-goblins:
     version: null
     packages: []
+    debug: []
   system-gremlins:
     version: null
     packages: []
+    debug: []
   system:
     version: null
     packages: []
+    debug: []
   world-goblins:
     version: null
     packages: []
+    debug: []
   world-gremlins:
     version: null
     packages: []
+    debug: []
   world:
-    version: 0.1.8-7
-    packages:
-      - turnstile-0.1.8-7-x86_64.pkg.tar.zst
-      - turnstile-dinit-0.1.8-7-x86_64.pkg.tar.zst
+    version: null
+    packages: []
+    debug: []
   lib32-goblins:
     version: null
     packages: []
+    debug: []
   lib32-gremlins:
     version: null
     packages: []
+    debug: []
   lib32:
     version: null
     packages: []
+    debug: []
   galaxy-goblins:
     version: null
     packages: []
+    debug: []
   galaxy-gremlins:
     version: null
     packages: []
+    debug: []
   galaxy:
-    version: null
-    packages: []
-team: world
+    version: 0.1.11-1
+    packages:
+      - turnstile-0.1.11-1-x86_64.pkg.tar.zst
+      - turnstile-dinit-0.1.11-1-x86_64.pkg.tar.zst
+    debug: []
+team: galaxy
