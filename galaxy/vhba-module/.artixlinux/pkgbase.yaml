@@ -46,16 +46,15 @@ repos:
     packages: []
     debug: []
   galaxy-goblins:
-    version: 20260313-60
-    packages:
-      - vhba-module-20260313-60-x86_64.pkg.tar.zst
+    version: null
+    packages: []
     debug: []
   galaxy-gremlins:
     version: null
     packages: []
     debug: []
   galaxy:
-    version: 20260313-63
+    version: 20260313-65
     packages:
-      - vhba-module-20260313-63-x86_64.pkg.tar.zst
+      - vhba-module-20260313-65-x86_64.pkg.tar.zst
     debug: []
