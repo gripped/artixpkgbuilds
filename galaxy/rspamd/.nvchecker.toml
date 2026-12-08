@@ -1,0 +1,4 @@
+[rspamd]
+source = "github"
+github = "rspamd/rspamd"
+use_latest_release = true
