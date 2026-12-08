@@ -1,0 +1,7 @@
+type            = process
+command         = /usr/bin/darkhttpd ${DIR:-/srv/http} --uid ${USER:-http} --gid ${GROUP:-http} --port ${PORT:-8080}
+env-file        = /etc/dinit.d/config/darkhttpd.conf
+smooth-recovery = true
+logfile         = /var/log/dinit/darkhttpd.log
+before          = login.target
+depends-on      = network.target
