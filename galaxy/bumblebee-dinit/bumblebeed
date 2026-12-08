@@ -1,0 +1,6 @@
+type            = process
+command         = /usr/bin/bumblebeed
+smooth-recovery = true
+logfile         = /var/log/dinit/bumblebeed.log
+after           = local.target
+before          = login.target
