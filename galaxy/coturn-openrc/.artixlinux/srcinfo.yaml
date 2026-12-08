@@ -1,0 +1,28 @@
+---
+version: 20261208-1
+pkgbase:
+  name: coturn-openrc
+  pkgdesc: coturn/ OpenRC init
+  pkgver: 20261208
+  pkgrel: 1
+  url: https://gitea.artixlinux.org/packages/coturn-openrc
+  arch:
+    - any
+  license:
+    - GPL-2.0-or-later
+  makedepends:
+    - artix-appstream-generator
+  depends:
+    - openrc
+    - coturn
+  provides:
+    - init-coturn
+  conflicts:
+    - init-coturn
+  source:
+    - coturn.initd
+  sha256sums:
+    - 65af98f781d24e1df8e038fb4157a6fff3936c892dbf9f62a23061d12a99d43f
+pkgname:
+  - name: coturn-openrc
+# generated with artixpkg 0.40.1-1-any
