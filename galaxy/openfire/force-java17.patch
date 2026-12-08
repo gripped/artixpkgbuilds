@@ -1,0 +1,15 @@
+diff --git a/pom.xml b/pom.xml
+index 9923943..9eca3b7 100644
+--- a/pom.xml
++++ b/pom.xml
+@@ -127,6 +127,10 @@
+         <slf4j.version>2.0.18</slf4j.version>
+         <log4j.version>2.26.0</log4j.version>
+         <ojdbc.version>23.26.2.0.0</ojdbc.version>
++
++        <!-- Force Java 17 for building and testing Openfire -->
++        <maven.compiler.release>17</maven.compiler.release>
++        <maven.compiler.testRelease>17</maven.compiler.testRelease>
+     </properties>
+ 
+     <profiles>
