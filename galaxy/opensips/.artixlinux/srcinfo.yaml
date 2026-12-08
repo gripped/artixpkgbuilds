@@ -1,0 +1,46 @@
+---
+version: 4.0.3-1
+pkgbase:
+  name: opensips
+  pkgdesc: An Open Source SIP Server able to act as a SIP proxy, registrar, location server, redirect server ...
+  pkgver: 4.0.3
+  pkgrel: 1
+  url: https://www.opensips.org
+  arch:
+    - x86_64
+  license:
+    - GPL-2.0-only
+  makedepends:
+    - libldap
+    - libmariadbclient
+    - libmicrohttpd
+    - libxml2
+    - libxslt
+    - lynx
+    - openssl
+    - postgresql-libs
+    - unixodbc
+    - git
+  optdepends:
+    - 'curl: db_http module'
+    - 'libldap: ldap module'
+    - 'libmicrohttpd: httpd module'
+    - 'libxml2: presence module'
+    - 'mariadb-libs: db_mysql module'
+    - 'openssl: tls_openssl module'
+    - postgresql-libs
+    - 'unixodbc: db_unixodbc module'
+  options:
+    - '!emptydirs'
+    - '!makeflags'
+  backup:
+    - etc/opensips/opensips.cfg
+    - etc/opensips/osipsconsolerc
+    - etc/opensips/opensipsctlrc
+  source:
+    - git+https://github.com/OpenSIPS/opensips.git#tag=4.0.3
+  sha256sums:
+    - f5e981958b9a72cf41cc0da66de8db81b13e6c65d59a0d19d505780d5583d524
+pkgname:
+  - name: opensips
+# generated with artixpkg 0.40.0-1-any
