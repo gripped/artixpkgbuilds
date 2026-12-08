@@ -1,0 +1,40 @@
+---
+version: 13.3.2-1
+pkgbase:
+  name: grafana
+  pkgdesc: Gorgeous metric viz, dashboards & editors for Graphite, InfluxDB & OpenTSDB
+  pkgver: 13.3.2
+  pkgrel: 1
+  url: https://grafana.com/
+  install: grafana.install
+  arch:
+    - x86_64
+  license:
+    - AGPL
+    - Apache
+  makedepends:
+    - git
+    - go
+    - npm
+    - grunt-cli
+    - python
+    - nodejs-lts-krypton
+    - yarn
+  depends:
+    - glibc
+    - freetype2
+    - fontconfig
+    - gsfonts
+  backup:
+    - etc/grafana.ini
+  source:
+    - git+https://github.com/grafana/grafana.git#tag=v13.3.2
+    - grafana.sysusers
+    - grafana.tmpfiles
+  sha512sums:
+    - ffe160b8b3d3c2d3243abc51fdb4d4f4079582890f7d5978cdbab57e513746614f1327c5577e11bb722ebf5c423767dd46e7e45e746701b396c9d55a091af37f
+    - 38b46d953837a7afa5a654dfeef163b210d56cad57d937018531d00cd63b5341d6f9cd777299bdc7a994d0cb7df09b8157aad0f166e76ad47564e1ad6d5441d4
+    - c1724bfc7cbd6a406f17acb661efca0f1e57e2c30cc1841f4cb7ccfc420adc40cc61cb1c023d00444827b2c40e9caa4c2fefbfd503419848c74a0b455b2375ab
+pkgname:
+  - name: grafana
+# generated with artixpkg 0.40.1-1-any
