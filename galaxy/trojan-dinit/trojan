@@ -1,0 +1,6 @@
+type            = process
+command         = /usr/bin/trojan /etc/trojan/config.json
+smooth-recovery = true
+logfile         = /var/log/dinit/trojan.log
+depends-on      = network.target
+before          = login.target
