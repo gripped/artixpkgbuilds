@@ -1,0 +1,6 @@
+type            = process
+command         = /usr/bin/vnstatd -n
+smooth-recovery = true
+logfile         = /var/log/dinit/vnstatd.log
+depends-on      = network.target
+before          = login.target
