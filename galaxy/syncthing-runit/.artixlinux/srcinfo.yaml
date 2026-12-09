@@ -1,0 +1,36 @@
+---
+version: 20260413-2
+pkgbase:
+  name: syncthing-runit
+  pkgdesc: Runit service script for syncthing
+  pkgver: 20260413
+  pkgrel: 2
+  url: https://artixlinux.org
+  install: syncthing-runit.install
+  arch:
+    - any
+  groups:
+    - runit-galaxy
+  license:
+    - BSD-3-Clause
+  depends:
+    - syncthing
+    - runit
+    - util-linux
+  provides:
+    - init-syncthing
+  conflicts:
+    - init-syncthing
+  backup:
+    - etc/runit/sv/syncthing/conf
+  source:
+    - syncthing.run
+    - logsyncthing.run
+    - syncthing.conf
+  sha256sums:
+    - 486f86711c73ca959fbc0f335802626ccf2a94b510bff5a1486ca7402e9c7fa1
+    - cc524d6e190a19a70ca34b66520abec2060e08041589b34a3a1048b63e6bf4a4
+    - 9af1ce2cf531c758a0a84f7e683172cac24081fbb2001d6e3125e512a214f03e
+pkgname:
+  - name: syncthing-runit
+# generated with artixpkg 0.38.5-1-any
