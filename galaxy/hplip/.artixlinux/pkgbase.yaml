@@ -1,7 +1,7 @@
 ---
 actions:
   addRepo: galaxy
-  removeRepo: world
+  removeRepo: galaxy-gremlins
   triggersBuild: false
   triggersRebuild: false
   triggersRepoAdd: true
@@ -53,8 +53,8 @@ repos:
     packages: []
     debug: []
   galaxy:
-    version: 2:3.26.6-2
+    version: 2:3.26.10-2
     packages:
-      - hplip-2:3.26.6-2-x86_64.pkg.tar.zst
+      - hplip-2:3.26.10-2-x86_64.pkg.tar.zst
     debug: []
 team: galaxy
