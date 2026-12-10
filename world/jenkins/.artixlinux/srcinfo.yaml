@@ -1,9 +1,9 @@
 ---
-version: 2.593-1
+version: 2.594-1
 pkgbase:
   name: jenkins
   pkgdesc: Extendable continuous integration server (latest)
-  pkgver: 2.593
+  pkgver: 2.594
   pkgrel: 1
   url: https://jenkins.io
   arch:
@@ -25,15 +25,15 @@ pkgbase:
   replaces:
     - jenkins-ci
   source:
-    - git+https://github.com/jenkinsci/jenkins.git#tag=jenkins-2.593
+    - git+https://github.com/jenkinsci/jenkins.git#tag=jenkins-2.594
     - jenkins.tmpfiles
     - jenkins.sysusers
     - skip-failing-test.patch
   sha512sums:
-    - 39306598c084041cda024aea87948b4a81e97576f331840d6ffa3edf622abc4f1975612d1d785c62bd2a86d0ce5a48e0fdaf6e6b345b204eebf5ccfeb05efaaf
+    - 25d3274936e3fcdc23bbd66c958eb270d14854a5cefc21c81f32dd0c79742abff7e5eb869e93d61c58d24e6a04be2a9ca3cc8edb52e44a44d3c2ae39d47496b3
     - 71bc4ad18cf1c65a6384f94529468b4f2cf318c81abb32bb59fc1f2d040739f021877607f58d4863d55d712df72e78ce3794fbab352224745e3cc2c01f498af7
     - d1118e1d20e499c88f3fbb6ac31a21200eeb46e77656dc9192fcdbaa2b132051a4e8acbeb5ba1ac357ff34dfd58d92d20e264dea4894210e00aa7019fc216442
     - 57e94c44f2bb9692349bb6e596fd7885832372bf11df0947b04c40b61a089491c6770cfbdf6ad42f2b4bcf222ad69ba0d8f5042ce27309f0f59c990c682fffcb
 pkgname:
   - name: jenkins
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
