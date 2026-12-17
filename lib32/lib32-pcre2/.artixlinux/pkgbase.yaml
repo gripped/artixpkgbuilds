@@ -41,9 +41,9 @@ repos:
     packages: []
     debug: []
   lib32:
-    version: 10.49-1
+    version: 10.50-1
     packages:
-      - lib32-pcre2-10.49-1-x86_64.pkg.tar.zst
+      - lib32-pcre2-10.50-1-x86_64.pkg.tar.zst
     debug: []
   galaxy-goblins:
     version: null
