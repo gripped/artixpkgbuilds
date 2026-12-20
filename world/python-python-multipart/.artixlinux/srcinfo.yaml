@@ -1,10 +1,10 @@
 ---
-version: 0.0.34-1
+version: 0.0.37-2
 pkgbase:
   name: python-python-multipart
   pkgdesc: streaming multipart parser for Python
-  pkgver: 0.0.34
-  pkgrel: 1
+  pkgver: 0.0.37
+  pkgrel: 2
   url: https://multipart.fastapiexpert.com
   arch:
     - any
@@ -14,15 +14,17 @@ pkgbase:
     - python-pytest
     - python-yaml
   makedepends:
+    - git
     - python-build
     - python-installer
     - python-hatchling
+    - python-uv-dynamic-versioning
   depends:
     - python
   source:
-    - python-python-multipart-0.0.34.tar.gz::https://github.com/kludex/python-multipart/archive/0.0.34.tar.gz
+    - git+https://github.com/kludex/python-multipart.git#tag=0.0.37
   sha512sums:
-    - 5cf83f77f3dc26c387f63239870b2a97f8169592aabf288fcb6a95abe9333f1e6da6d1ae1c5c0fd094a13af240ff6e56bf4a5712e8b118f96aa3b17b66fbea90
+    - e6a164a8dad39f1c3a52cd291901ec96e7f71256f26839861a000fb74d9c67bd7a6021c4a1ab2a7706c29671cf08b6c963b07383b115a8f6470f76da30f2ae39
 pkgname:
   - name: python-python-multipart
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
