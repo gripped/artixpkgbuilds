@@ -2,7 +2,7 @@
 team: galaxy
 actions:
   addRepo: galaxy
-  removeRepo: galaxy-gremlins
+  removeRepo: galaxy-goblins
   triggersBuild: false
   triggersRebuild: false
   triggersRepoAdd: true
@@ -50,15 +50,20 @@ repos:
     packages: []
     debug: []
   galaxy-gremlins:
-    version: null
-    packages: []
+    version: 21.3-15
+    packages:
+      - kodi-21.3-15-x86_64.pkg.tar.zst
+      - kodi-gles-21.3-15-x86_64.pkg.tar.zst
+      - kodi-eventclients-21.3-15-x86_64.pkg.tar.zst
+      - kodi-tools-texturepacker-21.3-15-x86_64.pkg.tar.zst
+      - kodi-dev-21.3-15-x86_64.pkg.tar.zst
     debug: []
   galaxy:
-    version: 21.3-14
+    version: 21.3-15.1
     packages:
-      - kodi-21.3-14-x86_64.pkg.tar.zst
-      - kodi-gles-21.3-14-x86_64.pkg.tar.zst
-      - kodi-eventclients-21.3-14-x86_64.pkg.tar.zst
-      - kodi-tools-texturepacker-21.3-14-x86_64.pkg.tar.zst
-      - kodi-dev-21.3-14-x86_64.pkg.tar.zst
+      - kodi-21.3-15.1-x86_64.pkg.tar.zst
+      - kodi-gles-21.3-15.1-x86_64.pkg.tar.zst
+      - kodi-eventclients-21.3-15.1-x86_64.pkg.tar.zst
+      - kodi-tools-texturepacker-21.3-15.1-x86_64.pkg.tar.zst
+      - kodi-dev-21.3-15.1-x86_64.pkg.tar.zst
     debug: []
