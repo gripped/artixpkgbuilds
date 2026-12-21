@@ -1,6 +1,6 @@
 ---
 actions:
-  addRepo: world-gremlins
+  addRepo: world
   removeRepo: null
   triggersBuild: true
   triggersRebuild: false
@@ -25,15 +25,8 @@ repos:
     packages: []
     debug: []
   world-gremlins:
-    version: 6.9.1-4
-    packages:
-      - brltty-6.9.1-4-x86_64.pkg.tar.zst
-      - brltty-udev-generic-6.9.1-4-x86_64.pkg.tar.zst
-      - dracut-brltty-6.9.1-4-x86_64.pkg.tar.zst
-      - java-brltty-6.9.1-4-x86_64.pkg.tar.zst
-      - ocaml-brltty-6.9.1-4-x86_64.pkg.tar.zst
-      - python-brltty-6.9.1-4-x86_64.pkg.tar.zst
-      - tcl-brltty-6.9.1-4-x86_64.pkg.tar.zst
+    version: null
+    packages: []
     debug: []
   world:
     version: 6.9.1-4
