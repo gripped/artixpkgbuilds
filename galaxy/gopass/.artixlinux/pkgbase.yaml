@@ -50,12 +50,11 @@ repos:
     packages: []
     debug: []
   galaxy-gremlins:
-    version: 1.17.6-1
-    packages:
-      - gopass-1.17.6-1-x86_64.pkg.tar.zst
+    version: null
+    packages: []
     debug: []
   galaxy:
-    version: 1.17.8-1
+    version: 1.18.3-1
     packages:
-      - gopass-1.17.8-1-x86_64.pkg.tar.zst
+      - gopass-1.18.3-1-x86_64.pkg.tar.zst
     debug: []
