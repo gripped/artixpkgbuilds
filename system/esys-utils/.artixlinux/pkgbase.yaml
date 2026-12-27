@@ -18,13 +18,13 @@ repos:
     packages: []
     debug: []
   system:
-    version: 262.2-4
+    version: 263-1
     packages:
-      - esysusers-262.2-4-x86_64.pkg.tar.zst
-      - etmpfiles-262.2-4-x86_64.pkg.tar.zst
-      - eshutdown-262.2-4-x86_64.pkg.tar.zst
-      - egummiboot-262.2-4-x86_64.pkg.tar.zst
-      - eukify-262.2-4-x86_64.pkg.tar.zst
+      - esysusers-263-1-x86_64.pkg.tar.zst
+      - etmpfiles-263-1-x86_64.pkg.tar.zst
+      - eshutdown-263-1-x86_64.pkg.tar.zst
+      - egummiboot-263-1-x86_64.pkg.tar.zst
+      - eukify-263-1-x86_64.pkg.tar.zst
     debug: []
   world-goblins:
     version: null
