@@ -1,7 +1,7 @@
 ---
 actions:
   addRepo: galaxy
-  removeRepo: world
+  removeRepo: galaxy-goblins
   triggersBuild: false
   triggersRebuild: false
   triggersRepoAdd: true
@@ -53,8 +53,8 @@ repos:
     packages: []
     debug: []
   galaxy:
-    version: 1.16.0-19
+    version: 1.16.0-20
     packages:
-      - trojan-1.16.0-19-x86_64.pkg.tar.zst
+      - trojan-1.16.0-20-x86_64.pkg.tar.zst
     debug: []
 team: galaxy
