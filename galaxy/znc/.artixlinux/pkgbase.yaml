@@ -1,7 +1,7 @@
 ---
 actions:
   addRepo: galaxy
-  removeRepo: world
+  removeRepo: galaxy-goblins
   triggersBuild: false
   triggersRebuild: false
   triggersRepoAdd: true
@@ -53,8 +53,8 @@ repos:
     packages: []
     debug: []
   galaxy:
-    version: 1.10.3-3
+    version: 1.10.3-4
     packages:
-      - znc-1.10.3-3-x86_64.pkg.tar.zst
+      - znc-1.10.3-4-x86_64.pkg.tar.zst
     debug: []
 team: galaxy
