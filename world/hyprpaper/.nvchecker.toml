@@ -1,5 +1,0 @@
-[hyprpaper]
-source = "github"
-github = "hyprwm/hyprpaper"
-prefix = "v"
-use_max_tag = true
