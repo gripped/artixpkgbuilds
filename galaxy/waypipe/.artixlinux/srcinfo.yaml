@@ -1,10 +1,10 @@
 ---
-version: 0.11.3-1
+version: 0.11.4-1.1
 pkgbase:
   name: waypipe
   pkgdesc: A proxy for Wayland protocol applications; like ssh -X
-  pkgver: 0.11.3
-  pkgrel: 1
+  pkgver: 0.11.4
+  pkgrel: 1.1
   url: https://gitlab.freedesktop.org/mstoeckl/waypipe
   arch:
     - x86_64
@@ -26,12 +26,14 @@ pkgbase:
     - vulkan-icd-loader
     - mesa
     - ffmpeg
+    - libgcc
+    - glibc
   optdepends:
     - 'openssh: recommended transport'
   source:
-    - https://gitlab.freedesktop.org/mstoeckl/waypipe/-/archive/v0.11.3/waypipe-v0.11.3.tar.gz
+    - https://gitlab.freedesktop.org/mstoeckl/waypipe/-/archive/v0.11.4/waypipe-v0.11.4.tar.gz
   sha256sums:
-    - 92482a459eb86bef2dae025ea2eb37f5560aea3d3744a097bed9d284b863a5a6
+    - 6f6507a8bc73588bfc3168bdeaebe499eeede6c5136f4d05269e86c1775cad98
 pkgname:
   - name: waypipe
-# generated with artixpkg 0.40.0-1-any
+# generated with artixpkg 0.40.1-1-any
