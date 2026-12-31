@@ -1,6 +1,6 @@
 ##
 ## Artix Linux repository mirrorlist
-## Generated on 2026-11-19 by artix-mlg
+## Generated on 2026-12-31 by artix-mlg
 ##
 
 # Artix mirrors
@@ -22,7 +22,6 @@ Server = https://mirrors.dotsrc.org/artix-linux/repos/$repo/os/$arch
 Server = https://mirror.group.one/artix/$repo/os/$arch
 # France
 Server = https://ftp.crifo.org/artix/repos/$repo/os/$arch
-Server = https://artix.toret.fr/$repo/os/$arch
 # Germany
 Server = https://mirror.netcologne.de/artix-linux/$repo/os/$arch
 Server = http://mirrors.redcorelinux.org/artixlinux/$repo/os/$arch
@@ -97,6 +96,7 @@ Server = https://mirror2.keiminem.com/artix/$repo/os/$arch
 # Russia
 Server = https://mirror.infirium.ru/artixlinux/$repo/os/$arch
 Server = https://mirrors.z941.com/artix/$repo/os/$arch
+Server = https://mirrorly.duckdns.org/mirror/artixlinux/$repo/os/$arch
 # Singapore
 Server = https://mirror.freedif.org/artix/$repo/os/$arch
 # Taiwan
