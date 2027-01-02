@@ -1,16 +1,16 @@
 # Maintainer: Zesko
 _pkgname="limine-entry-tool"
 pkgname="limine-mkinitcpio-hook"
-_pkgver=1.37.0
+_pkgver=1.41.2
 _extver=""
 pkgver="${_pkgver}${_extver}"
-pkgrel=1.1
+pkgrel=1
 pkgdesc="Install kernels for the Limine bootloader."
 arch=('x86_64' 'aarch64')
 url="https://gitlab.com/Zesko/limine-entry-tool"
 source=("${_pkgname}::git+${url}.git#tag=${pkgver}")
-source_x86_64=("https://github.com/graalvm/graalvm-ce-builds/releases/download/jdk-25.0.2/graalvm-community-jdk-25.0.2_linux-x64_bin.tar.gz")
-source_aarch64=("https://github.com/graalvm/graalvm-ce-builds/releases/download/jdk-25.0.2/graalvm-community-jdk-25.0.2_linux-aarch64_bin.tar.gz")
+source_x86_64=("https://github.com/graalvm/graalvm-ce-builds/releases/download/graal-25.6.5.1/graalvm-community-jdk-25i6-25.0.5.1_linux-x64_bin.tar.gz")
+source_aarch64=("https://github.com/graalvm/graalvm-ce-builds/releases/download/graal-25.6.5.1/graalvm-community-jdk-25i6-25.0.5.1_linux-aarch64_bin.tar.gz")
 license=("GPL3")
 provides=('limine-entry-tool')
 options=(!debug !strip)
@@ -25,17 +25,18 @@ depends=(
 optdepends=(
 	'kernel-modules-hook: Safely keeps kernel on upgrade failure'
 	'sbctl: Signs UEFI boot files for Secure Boot when enabled'
+	#'journalctl-desktop-notification: Sends desktop notifications when errors occur'
 )
 makedepends=('git' 'gradle')
 backup=(etc/limine-entry-tool.conf)
 conflicts=('limine-entry-tool')
-sha256sums=('7ca6dbfa9ca2df9a6d94cec6b385907aa7e36706bbc00031e7669a5e0a29e44c')
-sha256sums_x86_64=('e0be791c8fda4d03b6b0a0cb824fef3149736170057b3a515252b44419606af0')
-sha256sums_aarch64=('b4580d9f223d0a4b3a1757e58b18ff4c1db950e67e105fc5cb741457d2384a71')
+sha256sums=('3fcbe65a6945514f4b88b1e737e368a3268d22e77cd5433ff177ccca1a7e1413')
+sha256sums_x86_64=('d792848db26f1602f0a5cf2cd9279d9a652d32ab450d891ce616c9ca67e359d0')
+sha256sums_aarch64=('d8e6edf0009bb5d70c6a670eb030d36aa804795427306434c0f7f63c01435307')
 
 prepare() {
 	[[ -d "${_graalvm_version}" ]] && rm -rf "${_graalvm_version}"
-	mv graalvm-community-openjdk-*/ "${_graalvm_version}"
+	mv graalvm-community-*/ "${_graalvm_version}"
 	if ! command -v "${_graalvm_version}"/bin/javac >/dev/null 2>&1; then
 		echo "Error: ${_graalvm_version}/bin/javac not found." >&2
 		return 1
@@ -46,7 +47,7 @@ build() {
 	cd "$srcdir/${_pkgname}"
 	export GRAALVM_HOME="$srcdir/${_graalvm_version}"
 	export JAVA_HOME="${GRAALVM_HOME}"
-	export NATIVE_IMAGE_OPTIONS="-march=compatibility"
+	export NATIVE_IMAGE_OPTIONS="-march=compatibility --future-defaults=all"
 	/usr/bin/gradle clean nativeCompile -Dorg.gradle.java.home="${JAVA_HOME}"
 }
 
@@ -72,6 +73,4 @@ package() {
 	# limine hook symlinks
 	ln -sf /usr/bin/limine-reset-enroll "$pkgdir/etc/boot/hooks/pre.d/10-limine-reset-enroll"
 	ln -sf /usr/bin/limine-enroll-config "$pkgdir/etc/boot/hooks/post.d/90-limine-enroll-config"
-
-  rm -r $pkgdir/usr/lib/systemd
 }
